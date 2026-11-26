@@ -29,6 +29,7 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import retail.polemasket.digital.R
+import retail.polemasket.digital.ui.viewmodel.POLEMInstallViewModel
 import retail.polemasket.digital.ui.composable.approot.bottombar.BottomNavItem
 import retail.polemasket.digital.ui.composable.approot.bottombar.AppBottomBar
 import retail.polemasket.digital.ui.composable.approot.topbar.AppTopBar
@@ -69,7 +70,7 @@ private val bottomBarHiddenScreens: List<KClass<out NavRoute>> = listOf(
 )
 
 @Composable
-fun AppRoot() {
+fun AppRoot(installViewModel: POLEMInstallViewModel) {
     val navController = rememberNavController()
     val backStackEntry by navController.currentBackStackEntryAsState()
     val currentDestination = backStackEntry?.destination
@@ -98,7 +99,8 @@ fun AppRoot() {
             shouldShowTopBar = shouldShowTopBar,
             shouldShowBottomBar = shouldShowBottomBar,
             onNavigateToRoute = onNavigateToRoute,
-            onNavigateBack = { navController.popBackStack() }
+            onNavigateBack = { navController.popBackStack() },
+            installViewModel = installViewModel,
         )
 
         Box(
@@ -119,6 +121,7 @@ private fun AppRootContent(
     shouldShowBottomBar: Boolean,
     onNavigateToRoute: (BottomNavItem) -> Unit,
     onNavigateBack: () -> Unit,
+    installViewModel: POLEMInstallViewModel,
 ) {
     Scaffold(
         topBar = {
@@ -153,6 +156,7 @@ private fun AppRootContent(
         ) {
             AppNavHost(
                 navController = navController,
+                installViewModel = installViewModel,
                 modifier = Modifier
                     .fillMaxSize()
                     .padding(

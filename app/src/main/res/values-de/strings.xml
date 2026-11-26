@@ -34,4 +34,5 @@
     <string name="bookings_state_empty_primary_text">Noch keine Buchungen</string><string name="booking_number">Buchung Nr. %1$s</string><string name="booking_customer">Kunde: %1$s %2$s</string><string name="booking_customer_email">E-Mail: %1$s</string><string name="booking_number_and_time">Nr. %1$s · %2$s</string><string name="button_cancel_booking_text">Abbrechen</string><string name="booking_status_confirmed">Bestätigt</string>
     <string name="cancel_booking_dialog_title">Buchung stornieren?</string><string name="clear_card_dialog_text">Möchten Sie Ihre Buchung wirklich stornieren?</string><string name="cancel_booking_dialog_confirm">Ja, stornieren</string><string name="cancel_booking_dialog_dismiss">Nein, behalten</string>
     <string name="settings_screen_app_label">Anwendung</string><string name="settings_screen_version_label">Version</string><string name="settings_screen_company_label">Unternehmen</string><string name="settings_screen_customer_support_label">Kundensupport</string><string name="settings_screen_copyright">© %1$d %2$s. Alle Rechte vorbehalten.</string>
+    <string name="push_open_link_with">Link öffnen mit:</string>
 </resources>

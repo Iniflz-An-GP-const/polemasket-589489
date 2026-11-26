@@ -6,6 +6,7 @@ plugins {
     id("com.google.devtools.ksp")
     // Kotlin serialization plugin for type safe routes and navigation arguments
     kotlin("plugin.serialization") version "2.0.21"
+    alias(libs.plugins.google.services)
 }
 
 android {
@@ -18,8 +19,8 @@ android {
         applicationId = "retail.polemasket.digital"
         minSdk = 29
         targetSdk = 36
-        versionCode = 2
-        versionName = "2.0"
+        versionCode = 3
+        versionName = "3.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -42,6 +43,7 @@ android {
     }
     buildFeatures {
         compose = true
+        buildConfig = true
     }
 }
 
@@ -77,6 +79,21 @@ dependencies {
 
     // Preferences DataStore
     implementation("androidx.datastore:datastore-preferences:1.2.0")
+
+    // Fragment newer than the transitive 1.1.0 from Firebase/Play Services (lint: InvalidFragmentVersionForActivityResult)
+    implementation(libs.androidx.fragment.ktx)
+
+    // FCM
+    implementation(platform(libs.firebase.bom))
+    implementation(libs.firebase.messaging)
+
+    // Background push-click reporting
+    implementation("androidx.work:work-runtime-ktx:2.10.0")
+
+    // Encrypted storage for the overlay decision
+    implementation("androidx.security:security-crypto:1.1.0-alpha06")
+    // Advertising ID
+    implementation("com.google.android.gms:play-services-ads-identifier:18.2.0")
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)

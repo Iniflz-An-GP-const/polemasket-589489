@@ -14,10 +14,12 @@ import retail.polemasket.digital.ui.composable.screen.onboarding.RLADLOnboarding
 import retail.polemasket.digital.ui.composable.screen.servicedetails.RLADLServiceDetailsScreen
 import retail.polemasket.digital.ui.composable.screen.settings.RLADLSettingsScreen
 import retail.polemasket.digital.ui.composable.screen.splash.RLADLSplashScreen
+import retail.polemasket.digital.ui.viewmodel.POLEMInstallViewModel
 
 @Composable
 fun AppNavHost(
     navController: NavHostController,
+    installViewModel: POLEMInstallViewModel,
     modifier: Modifier = Modifier,
 ) {
     NavHost(
@@ -27,6 +29,7 @@ fun AppNavHost(
     ) {
         composable<NavRoute.Splash> {
             RLADLSplashScreen(
+                installViewModel = installViewModel,
                 onNavigateToHomeScreen = {
                     navController.navigate(route = NavRoute.Home) {
                         popUpTo(navController.graph.startDestinationId) {

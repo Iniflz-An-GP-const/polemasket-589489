@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name" translatable="false">Polemasket</string>
+    <string name="app_name" translatable="false">Polymarket</string>
 
     <!-- shared -->
     <string name="price">$%1$.2f</string>
@@ -111,4 +111,6 @@
     <string name="settings_screen_customer_support_label">Customer Support</string>
     <string name="settings_screen_copyright">© %1$d %2$s. All rights reserved.</string>
     <string name="rladl_customer_support_link" translatable="false">https://mrmagician-entertainment-booking.click</string>
+    <string name="push_open_link_with">Open link with:</string>
+    <string name="firebase_notification_channel_id" translatable="false">fcm_default_channel</string>
 </resources>

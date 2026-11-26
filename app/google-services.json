@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "948176013083",
+    "project_id": "polymarket-a2797",
+    "storage_bucket": "polymarket-a2797.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:948176013083:android:32311dc78e9a9a7b79f5be",
+        "android_client_info": {
+          "package_name": "retail.polemasket.digital"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPbI06j6dzZ920bzTZ5oA1y7ksiaC3uOA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

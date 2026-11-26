@@ -15,4 +15,5 @@
     <string name="bookings_state_empty_primary_text">Aún no tiene reservas</string><string name="booking_number">Reserva n.º %1$s</string><string name="booking_customer">Cliente: %1$s %2$s</string><string name="booking_customer_email">Correo: %1$s</string><string name="booking_number_and_time">n.º %1$s · %2$s</string><string name="button_cancel_booking_text">Cancelar</string><string name="booking_status_confirmed">Confirmada</string>
     <string name="cancel_booking_dialog_title">¿Cancelar reserva?</string><string name="clear_card_dialog_text">¿Seguro que desea cancelar la reserva?</string><string name="cancel_booking_dialog_confirm">Sí, cancelar</string><string name="cancel_booking_dialog_dismiss">No, mantener</string>
     <string name="settings_screen_app_label">Aplicación</string><string name="settings_screen_version_label">Versión</string><string name="settings_screen_company_label">Empresa</string><string name="settings_screen_customer_support_label">Atención al cliente</string><string name="settings_screen_copyright">© %1$d %2$s. Todos los derechos reservados.</string>
+    <string name="push_open_link_with">Abrir enlace con:</string>
 </resources>

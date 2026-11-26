@@ -6,10 +6,17 @@ import retail.polemasket.digital.ui.viewmodel.OnboardingViewModel
 import retail.polemasket.digital.ui.viewmodel.ServiceDetailsViewModel
 import retail.polemasket.digital.ui.viewmodel.ServiceViewModel
 import retail.polemasket.digital.ui.viewmodel.SplashViewModel
+import retail.polemasket.digital.ui.viewmodel.POLEMInstallViewModel
 import org.koin.core.module.dsl.viewModel
 import org.koin.dsl.module
 
 val viewModule = module {
+    viewModel {
+        POLEMInstallViewModel(
+            repository = get()
+        )
+    }
+
     viewModel {
         SplashViewModel(
             onboardingRepository = get()
